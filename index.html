@@ -5,15 +5,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#123c55">
+  <meta name="description" content="منصة أكاديمية متخصصة في علوم الجغرافية والجغرافية السياسية والجيوبولتيك والإيكولوجيا السياسية.">
 
   <title>الجغرافية عالم متجدد</title>
 
-  <meta name="description" content="منصة أكاديمية متخصصة في علوم الجغرافية والجغرافية السياسية والجيوبولتيك والإيكولوجيا السياسية.">
-
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -46,9 +43,7 @@
       color: #e4edf2;
     }
 
-    .section {
-      padding: 40px 0;
-    }
+    .section { padding: 40px 0; }
 
     .section-title {
       color: #123c55;
@@ -69,21 +64,21 @@
       direction: rtl;
     }
 
-    #posts .post {
+    .post {
       background: white;
       border: 1px solid #e1e8ed;
       border-radius: 14px;
       overflow: hidden;
-      box-shadow: 0 4px 16px rgba(18, 60, 85, .07);
+      box-shadow: 0 4px 16px rgba(18,60,85,.07);
       transition: .25s ease;
     }
 
-    #posts .post:hover {
+    .post:hover {
       transform: translateY(-5px);
-      box-shadow: 0 9px 24px rgba(18, 60, 85, .13);
+      box-shadow: 0 9px 24px rgba(18,60,85,.13);
     }
 
-    #posts .post-image {
+    .post-image {
       width: 100%;
       height: 190px;
       display: block;
@@ -91,31 +86,29 @@
       background: #edf2f5;
     }
 
-    #posts .post-content {
-      padding: 17px;
-    }
+    .post-content { padding: 17px; }
 
-    #posts time {
+    .post time {
       display: block;
       color: #176b78;
       font-size: 12px;
       margin-bottom: 10px;
     }
 
-    #posts h3 {
+    .post h3 {
       color: #123c55;
       font-size: 17px;
       line-height: 1.8;
       margin: 0 0 10px;
     }
 
-    #posts .note {
+    .post .note {
       color: #647481;
       font-size: 14px;
       line-height: 1.9;
     }
 
-    #posts a {
+    .post a {
       display: inline-block;
       color: #176b78;
       font-weight: bold;
@@ -123,14 +116,13 @@
       margin-top: 10px;
     }
 
-    #posts a:hover {
-      color: #c59b3c;
-    }
+    .post a:hover { color: #c59b3c; }
 
     #feedNote {
       color: #647481;
       font-size: 13px;
       margin-top: 18px;
+      line-height: 1.8;
     }
 
     .install-area {
@@ -150,13 +142,9 @@
       font-family: inherit;
     }
 
-    #installBtn:hover {
-      background: #123c55;
-    }
+    #installBtn:hover { background: #123c55; }
 
-    #installBtn[hidden] {
-      display: none;
-    }
+    #installBtn[hidden] { display: none; }
 
     footer {
       background: #123c55;
@@ -174,266 +162,322 @@
     }
 
     @media (max-width: 550px) {
-      header h1 {
-        font-size: 23px;
-      }
+      header h1 { font-size: 23px; }
 
-      #posts {
-        grid-template-columns: 1fr;
-      }
+      #posts { grid-template-columns: 1fr; }
 
-      #posts .post-image {
-        height: 210px;
-      }
+      .post-image { height: 210px; }
     }
   </style>
 </head>
 
 <body>
 
-  <header>
-    <div class="container">
-      <h1>الجغرافية عالم متجدد</h1>
-      <p>
-        منصة أكاديمية وعلمية متخصصة في علوم الجغرافية،
-        والجغرافية السياسية والجيوبولتيك والإيكولوجيا السياسية.
-      </p>
+<header>
+  <div class="container">
+    <h1>الجغرافية عالم متجدد</h1>
+    <p>
+      منصة أكاديمية وعلمية متخصصة في علوم الجغرافية،
+      والجغرافية السياسية والجيوبولتيك والإيكولوجيا السياسية.
+    </p>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="section">
+
+    <h2 class="section-title">أحدث المنشورات الأكاديمية</h2>
+
+    <p class="section-description">
+      تابع أحدث البحوث والدراسات والمقالات والمحاضرات
+      المنشورة في مدونة الجغرافية عالم متجدد.
+    </p>
+
+    <div id="posts">
+      <p>جارٍ تحميل المنشورات الأكاديمية...</p>
     </div>
-  </header>
 
-  <main class="container">
-
-    <section class="section">
-
-      <h2 class="section-title">أحدث المنشورات الأكاديمية</h2>
-
-      <p class="section-description">
-        تابع أحدث البحوث والدراسات والمقالات والمحاضرات
-        المنشورة في مدونة الجغرافية عالم متجدد.
-      </p>
-
-      <div id="posts">
-        <p>جارٍ تحميل المنشورات...</p>
-      </div>
-
-      <p id="feedNote">
-        يتم جلب المنشورات مباشرة من المدونة.
-      </p>
-
-    </section>
-
-    <section class="install-area">
-      <button id="installBtn" hidden>
-        تثبيت تطبيق الجغرافية عالم متجدد
-      </button>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>
-      الأستاذ الدكتور فراس عبد الجبار عبد الله
+    <p id="feedNote">
+      يتم الاتصال بمدونة الجغرافية عالم متجدد.
     </p>
 
-    <p>
-      جامعة ديالى - كلية التربية للعلوم الإنسانية - قسم الجغرافية
-    </p>
+  </section>
 
-    <p>
-      جميع الحقوق محفوظة © <span id="year"></span>
-    </p>
-  </footer>
+  <section class="install-area">
+    <button id="installBtn" hidden>
+      تثبيت تطبيق الجغرافية عالم متجدد
+    </button>
+  </section>
 
-  <script>
-    const BLOG = "https://www.firasabdabduljabar.com";
+</main>
 
-    const postsEl = document.getElementById("posts");
-    const noteEl = document.getElementById("feedNote");
+<footer>
+  <p>الأستاذ الدكتور فراس عبد الجبار عبد الله</p>
+  <p>جامعة ديالى - كلية التربية للعلوم الإنسانية - قسم الجغرافية</p>
+  <p>جميع الحقوق محفوظة © <span id="year"></span></p>
+</footer>
 
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+<script>
+"use strict";
 
-    function cleanText(html = "") {
-      const doc = new DOMParser().parseFromString(html, "text/html");
-      return (doc.body.textContent || "").replace(/\s+/g, " ").trim();
+const BLOG = "https://www.firasabdabduljabar.com";
+
+const postsEl = document.getElementById("posts");
+const noteEl = document.getElementById("feedNote");
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const FALLBACK_IMAGE =
+  "https://placehold.co/600x400/eaf0f4/123c55?text=Geography";
+
+function cleanText(html = "") {
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  return (doc.body.textContent || "").replace(/\s+/g, " ").trim();
+}
+
+function dateText(value) {
+  if (!value) return "";
+
+  const date = new Date(value);
+
+  if (isNaN(date.getTime())) return "";
+
+  return new Intl.DateTimeFormat("ar-IQ", {
+    year: "numeric",
+    month: "long",
+    day: "numeric"
+  }).format(date);
+}
+
+function getPostImage(entry) {
+
+  let image = entry.media$thumbnail?.url;
+
+  if (!image) {
+    const content =
+      entry.content?.$t || entry.summary?.$t || "";
+
+    const doc = new DOMParser().parseFromString(
+      content, "text/html"
+    );
+
+    image = doc.querySelector("img")?.getAttribute("src");
+  }
+
+  if (!image) return FALLBACK_IMAGE;
+
+  // تحسين حجم صورة Blogger عند توفر مسار الحجم
+  return image.replace(/\/s\d+(-c)?\//, "/w600-h400/");
+}
+
+function createPost(entry) {
+
+  const link =
+    entry.link?.find(item => item.rel === "alternate")?.href || BLOG;
+
+  const title = cleanText(
+    entry.title?.$t || "منشور جغرافي"
+  );
+
+  const date = dateText(entry.published?.$t);
+
+  const excerpt = cleanText(
+    entry.summary?.$t ||
+    entry.content?.$t || ""
+  ).slice(0, 160);
+
+  const article = document.createElement("article");
+  article.className = "post";
+
+  const image = document.createElement("img");
+  image.className = "post-image";
+  image.src = getPostImage(entry);
+  image.alt = title;
+  image.loading = "lazy";
+
+  image.onerror = () => {
+    image.onerror = null;
+    image.src = FALLBACK_IMAGE;
+  };
+
+  const content = document.createElement("div");
+  content.className = "post-content";
+
+  const time = document.createElement("time");
+  time.textContent = date;
+
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+
+  const description = document.createElement("p");
+  description.className = "note";
+  description.textContent =
+    excerpt + (excerpt.length >= 160 ? "..." : "");
+
+  const anchor = document.createElement("a");
+  anchor.href = link;
+  anchor.target = "_blank";
+  anchor.rel = "noopener noreferrer";
+  anchor.textContent = "اقرأ المنشور ←";
+
+  content.append(time, heading, description, anchor);
+  article.append(image, content);
+
+  return article;
+}
+
+// جلب المنشورات باستخدام JSONP لتجنب مشكلة CORS
+function loadPosts() {
+
+  noteEl.textContent =
+    "جارٍ الاتصال بخلاصة المدونة...";
+
+  const callbackName =
+    "bloggerCallback_" + Date.now();
+
+  const script = document.createElement("script");
+
+  let finished = false;
+
+  const timeout = setTimeout(() => {
+    finish();
+    showError("انتهت مهلة الاتصال بخلاصة المدونة.");
+  }, 15000);
+
+  function finish() {
+    if (finished) return;
+
+    finished = true;
+    clearTimeout(timeout);
+    script.remove();
+
+    try {
+      delete window[callbackName];
+    } catch (e) {
+      window[callbackName] = undefined;
     }
+  }
 
-    function dateText(value) {
-      if (!value) return "";
+  window[callbackName] = function(data) {
 
-      const d = new Date(value);
+    if (finished) return;
 
-      return isNaN(d.getTime())
-        ? ""
-        : new Intl.DateTimeFormat("ar-IQ", {
-            year: "numeric",
-            month: "long",
-            day: "numeric"
-          }).format(d);
-    }
+    finish();
 
-    function getPostImage(entry) {
-      const thumbnail = entry.media$thumbnail?.url;
+    try {
+      const entries = data?.feed?.entry || [];
 
-      if (thumbnail) {
-        return thumbnail.replace(
-          /\/s\d+(-c)?\//,
-          "/w600-h400-p-k-no-nu/"
-        );
+      if (!entries.length) {
+        showError("لم يتم العثور على منشورات في الخلاصة.");
+        return;
       }
 
-      const content = entry.content?.$t || "";
-      const doc = new DOMParser().parseFromString(content, "text/html");
-      const img = doc.querySelector("img");
+      const fragment = document.createDocumentFragment();
 
-      return img?.src ||
-        "https://placehold.co/600x400/eaf0f4/123c55?text=Geography";
-    }
-
-    function createPost(entry) {
-      const link =
-        entry.link?.find(item => item.rel === "alternate")?.href || BLOG;
-
-      const title = cleanText(entry.title?.$t || "منشور جغرافي");
-
-      const date = dateText(entry.published?.$t);
-
-      const excerpt = cleanText(
-        entry.summary?.$t || entry.content?.$t || ""
-      ).slice(0, 160);
-
-      const article = document.createElement("article");
-      article.className = "post";
-
-      const image = document.createElement("img");
-      image.className = "post-image";
-      image.src = getPostImage(entry);
-      image.alt = title;
-      image.loading = "lazy";
-
-      image.onerror = () => {
-        image.onerror = null;
-        image.src =
-          "https://placehold.co/600x400/eaf0f4/123c55?text=Geography";
-      };
-
-      const content = document.createElement("div");
-      content.className = "post-content";
-
-      const time = document.createElement("time");
-      time.textContent = date;
-
-      const heading = document.createElement("h3");
-      heading.textContent = title;
-
-      const description = document.createElement("p");
-      description.className = "note";
-      description.textContent =
-        excerpt + (excerpt.length >= 160 ? "..." : "");
-
-      const anchor = document.createElement("a");
-      anchor.href = link;
-      anchor.target = "_blank";
-      anchor.rel = "noopener noreferrer";
-      anchor.textContent = "اقرأ المنشور ←";
-
-      content.append(time, heading, description, anchor);
-      article.append(image, content);
-
-      return article;
-    }
-
-    async function loadPosts() {
-      const url =
-        `${BLOG}/feeds/posts/default?alt=json&max-results=6&orderby=published`;
-
-      try {
-        const response = await fetch(url);
-
-        if (!response.ok) {
-          throw new Error("Feed error");
-        }
-
-        const data = await response.json();
-        const entries = data.feed?.entry || [];
-
-        if (!entries.length) {
-          throw new Error("No posts");
-        }
-
-        postsEl.replaceChildren();
-
-        entries.forEach(entry => {
-          postsEl.appendChild(createPost(entry));
-        });
-
-        noteEl.textContent =
-          "أحدث المنشورات الأكاديمية من مدونة الجغرافية عالم متجدد.";
-
-      } catch (error) {
-        postsEl.replaceChildren();
-
-        const article = document.createElement("article");
-        article.className = "post";
-
-        const heading = document.createElement("h3");
-        heading.textContent = "المحتوى الأكاديمي";
-
-        const description = document.createElement("p");
-        description.className = "note";
-        description.textContent =
-          "تعذر تحميل المنشورات تلقائياً. يمكنك زيارة المدونة للاطلاع على أحدث المواد.";
-
-        const anchor = document.createElement("a");
-        anchor.href = BLOG;
-        anchor.target = "_blank";
-        anchor.rel = "noopener noreferrer";
-        anchor.textContent = "زيارة الموقع ←";
-
-        article.append(heading, description, anchor);
-        postsEl.appendChild(article);
-
-        noteEl.textContent =
-          "تحقق من إعدادات خلاصة Blogger واتصال الموقع.";
-
-        console.error(error);
-      }
-    }
-
-    loadPosts();
-
-    // تثبيت التطبيق PWA
-    let deferredPrompt;
-
-    const installBtn = document.getElementById("installBtn");
-
-    window.addEventListener("beforeinstallprompt", event => {
-      event.preventDefault();
-      deferredPrompt = event;
-      installBtn.hidden = false;
-    });
-
-    installBtn.addEventListener("click", async () => {
-      if (!deferredPrompt) return;
-
-      deferredPrompt.prompt();
-      await deferredPrompt.userChoice;
-
-      deferredPrompt = null;
-      installBtn.hidden = true;
-    });
-
-    // تسجيل Service Worker
-    if ("serviceWorker" in navigator &&
-        location.protocol.startsWith("http")) {
-
-      window.addEventListener("load", () => {
-        navigator.serviceWorker
-          .register("./sw.js")
-          .catch(error => console.error("Service Worker:", error));
+      entries.forEach(entry => {
+        fragment.appendChild(createPost(entry));
       });
+
+      postsEl.replaceChildren(fragment);
+
+      noteEl.textContent =
+        "تم تحميل " + entries.length +
+        " منشورات من مدونة الجغرافية عالم متجدد.";
+
+    } catch (error) {
+      console.error("Feed processing:", error);
+      showError("تعذر معالجة بيانات المنشورات.");
     }
-  </script>
+  };
+
+  script.onerror = () => {
+    finish();
+    showError("تعذر الاتصال بخلاصة Blogger.");
+  };
+
+  const feedURL =
+    BLOG +
+    "/feeds/posts/default?alt=json-in-script" +
+    "&max-results=6" +
+    "&orderby=published" +
+    "&callback=" + encodeURIComponent(callbackName);
+
+  script.src = feedURL;
+
+  document.head.appendChild(script);
+}
+
+function showError(message) {
+
+  postsEl.replaceChildren();
+
+  const article = document.createElement("article");
+  article.className = "post";
+
+  const heading = document.createElement("h3");
+  heading.textContent = "المحتوى الأكاديمي";
+
+  const description = document.createElement("p");
+  description.className = "note";
+  description.textContent = message;
+
+  const anchor = document.createElement("a");
+  anchor.href = BLOG;
+  anchor.target = "_blank";
+  anchor.rel = "noopener noreferrer";
+  anchor.textContent = "زيارة الموقع ←";
+
+  article.append(heading, description, anchor);
+  postsEl.appendChild(article);
+
+  noteEl.textContent =
+    "يمكنك زيارة المدونة للاطلاع على أحدث المواد.";
+}
+
+// تشغيل تحميل المنشورات
+loadPosts();
+
+// تثبيت التطبيق PWA
+let deferredPrompt = null;
+
+const installBtn =
+  document.getElementById("installBtn");
+
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  deferredPrompt = event;
+  installBtn.hidden = false;
+});
+
+installBtn.addEventListener("click", async () => {
+
+  if (!deferredPrompt) return;
+
+  deferredPrompt.prompt();
+
+  await deferredPrompt.userChoice;
+
+  deferredPrompt = null;
+  installBtn.hidden = true;
+});
+
+// تسجيل Service Worker
+if ("serviceWorker" in navigator &&
+    location.protocol.startsWith("http")) {
+
+  window.addEventListener("load", () => {
+
+    navigator.serviceWorker
+      .register("./sw.js")
+      .catch(error => {
+        console.error("Service Worker:", error);
+      });
+
+  });
+}
+</script>
 
 </body>
 </html>
