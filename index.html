@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123c55">
+<meta name="description" content="الجغرافية عالم متجدد - منصة أكاديمية متخصصة في علوم الجغرافية والبحوث والمحاضرات والمصطلحات.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<title>الجغرافية عالم متجدد</title>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="الرئيسية">
+    <span class="brandmark">🌍</span>
+    <span><strong>الجغرافية عالم متجدد</strong><small>منصة أكاديمية وعلمية متخصصة</small></span>
+  </a>
+  <button id="installBtn" class="install" hidden>تثبيت التطبيق</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">بوابتكم إلى المعرفة الجغرافية</span>
+      <h1>اكتشف العالم<br><em>بعيون جغرافية</em></h1>
+      <p>بحوث ودراسات ومحاضرات ومصطلحات جغرافية في منصة علمية واحدة.</p>
+      <a class="primary" href="#latest">استكشف المحتوى <span>←</span></a>
+    </div>
+    <div class="globe" aria-hidden="true">🌐</div>
+  </section>
+
+  <section class="quicklinks" aria-label="الأقسام الرئيسية">
+    <a href="#latest"><span>📚</span><b>المكتبة الأكاديمية</b><small>بحوث ورسائل جامعية</small></a>
+    <a href="#latest"><span>🎓</span><b>المحاضرات</b><small>مواد دراسية</small></a>
+    <a href="#directory"><span>👥</span><b>دليل الجغرافيين</b><small>شبكة الباحثين</small></a>
+    <a href="#dictionary"><span>🧭</span><b>قاموس المصطلحات</b><small>مفاهيم جغرافية</small></a>
+    <a href="#latest"><span>🌏</span><b>الجغرافية السياسية</b><small>دراسات وتحليلات</small></a>
+    <a href="#quiz"><span>🧠</span><b>اختبر معلوماتك</b><small>اختبارات جغرافية</small></a>
+  </section>
+
+  <section class="section" id="latest">
+    <div class="section-head"><div><span class="eyebrow">تحديثات المنصة</span><h2>أحدث المنشورات</h2></div><a href="https://www.firasabdabduljabar.com/" target="_blank" rel="noopener">زيارة الموقع ↗</a></div>
+    <div id="posts" class="posts"><div class="loading">يجري تحميل أحدث المنشورات…</div></div>
+    <p id="feedNote" class="note"></p>
+  </section>
+
+  <section class="feature" id="directory">
+    <div><span class="eyebrow">مجتمع علمي عابر للحدود</span><h2>دليل الجغرافيين</h2><p>مساحة للتعريف بالجغرافيين والباحثين وتخصصاتهم ومؤسساتهم الأكاديمية.</p><a class="primary" href="https://www.firasabdabduljabar.com/p/blog-page_186.html" target="_blank" rel="noopener">الدخول إلى الدليل ←</a></div>
+    <div class="feature-icon">🗺️</div>
+  </section>
+
+  <section class="section split" id="dictionary">
+    <div><span class="eyebrow">المعرفة الجغرافية</span><h2>مصطلحات ومفاهيم</h2><p>نافذة للتعرف على المفاهيم والمصطلحات الجغرافية الأساسية والمتخصصة.</p></div>
+    <a class="outline" href="https://www.firasabdabduljabar.com/" target="_blank" rel="noopener">تصفح الموسوعة ←</a>
+  </section>
+
+  <section class="quiz" id="quiz"><span>🧠</span><div><h2>هل أنت مستعد لاختبار معرفتك؟</h2><p>انتقل إلى الاختبارات والأنشطة الجغرافية على المنصة.</p></div><a href="https://www.firasabdabduljabar.com/p/blog-page_25.html" target="_blank" rel="noopener">ابدأ الاختبار ←</a></section>
+</main>
+<footer><strong>الجغرافية عالم متجدد</strong><p>إشراف الأستاذ الدكتور فراس عبد الجبار عبد الله</p><a href="https://www.firasabdabduljabar.com/" target="_blank" rel="noopener">firasabdabduljabar.com</a><small>© <span id="year"></span> جميع الحقوق محفوظة</small></footer>
+<nav class="bottom-nav">
+ <a href="#" class="active"><span>⌂</span>الرئيسية</a>
+ <a href="#latest"><span>▤</span>المنشورات</a>
+ <a href="#directory"><span>♧</span>الدليل</a>
+ <a href="#quiz"><span>◎</span>الاختبارات</a>
+</nav>
+<script src="app.js"></script>
+</body></html>
