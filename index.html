@@ -1,483 +1,174 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#123c55">
-  <meta name="description" content="منصة أكاديمية متخصصة في علوم الجغرافية والجغرافية السياسية والجيوبولتيك والإيكولوجيا السياسية.">
-
+  <meta name="description" content="منصة أكاديمية تفاعلية متخصصة في علوم الجغرافية والجغرافية السياسية والجيوبولتيك والإيكولوجيا السياسية.">
+  <meta name="application-name" content="الجغرافية عالم متجدد">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="الجغرافية">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
   <title>الجغرافية عالم متجدد</title>
-
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: Tahoma, Arial, sans-serif;
-      background: #f4f7f9;
-      color: #123c55;
-      direction: rtl;
-    }
-
-    .container {
-      width: min(1150px, 92%);
-      margin: auto;
-    }
-
-    header {
-      background: #123c55;
-      color: white;
-      padding: 35px 15px;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0 0 12px;
-      font-size: 29px;
-    }
-
-    header p {
-      line-height: 1.9;
-      margin: 0;
-      color: #e4edf2;
-    }
-
-    .section { padding: 40px 0; }
-
-    .section-title {
-      color: #123c55;
-      font-size: 25px;
-      margin-bottom: 10px;
-    }
-
-    .section-description {
-      color: #647481;
-      line-height: 1.9;
-      margin-bottom: 25px;
-    }
-
-    #posts {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-      direction: rtl;
-    }
-
-    .post {
-      background: white;
-      border: 1px solid #e1e8ed;
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 4px 16px rgba(18,60,85,.07);
-      transition: .25s ease;
-    }
-
-    .post:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 9px 24px rgba(18,60,85,.13);
-    }
-
-    .post-image {
-      width: 100%;
-      height: 190px;
-      display: block;
-      object-fit: cover;
-      background: #edf2f5;
-    }
-
-    .post-content { padding: 17px; }
-
-    .post time {
-      display: block;
-      color: #176b78;
-      font-size: 12px;
-      margin-bottom: 10px;
-    }
-
-    .post h3 {
-      color: #123c55;
-      font-size: 17px;
-      line-height: 1.8;
-      margin: 0 0 10px;
-    }
-
-    .post .note {
-      color: #647481;
-      font-size: 14px;
-      line-height: 1.9;
-    }
-
-    .post a {
-      display: inline-block;
-      color: #176b78;
-      font-weight: bold;
-      text-decoration: none;
-      margin-top: 10px;
-    }
-
-    .post a:hover { color: #c59b3c; }
-
-    #feedNote {
-      color: #647481;
-      font-size: 13px;
-      margin-top: 18px;
-      line-height: 1.8;
-    }
-
-    .install-area {
-      text-align: center;
-      padding: 20px;
-      margin: 25px 0;
-    }
-
-    #installBtn {
-      border: 0;
-      background: #176b78;
-      color: white;
-      padding: 13px 28px;
-      border-radius: 9px;
-      font-size: 16px;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    #installBtn:hover { background: #123c55; }
-
-    #installBtn[hidden] { display: none; }
-
-    footer {
-      background: #123c55;
-      color: white;
-      text-align: center;
-      padding: 22px 10px;
-      font-size: 13px;
-      line-height: 2;
-    }
-
-    @media (max-width: 850px) {
-      #posts {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 550px) {
-      header h1 { font-size: 23px; }
-
-      #posts { grid-template-columns: 1fr; }
-
-      .post-image { height: 210px; }
-    }
-  </style>
 </head>
-
 <body>
-
-<header>
-  <div class="container">
-    <h1>الجغرافية عالم متجدد</h1>
-    <p>
-      منصة أكاديمية وعلمية متخصصة في علوم الجغرافية،
-      والجغرافية السياسية والجيوبولتيك والإيكولوجيا السياسية.
-    </p>
-  </div>
-</header>
-
-<main class="container">
-
-  <section class="section">
-
-    <h2 class="section-title">أحدث المنشورات الأكاديمية</h2>
-
-    <p class="section-description">
-      تابع أحدث البحوث والدراسات والمقالات والمحاضرات
-      المنشورة في مدونة الجغرافية عالم متجدد.
-    </p>
-
-    <div id="posts">
-      <p>جارٍ تحميل المنشورات الأكاديمية...</p>
-    </div>
-
-    <p id="feedNote">
-      يتم الاتصال بمدونة الجغرافية عالم متجدد.
-    </p>
-
-  </section>
-
-  <section class="install-area">
-    <button id="installBtn" hidden>
-      تثبيت تطبيق الجغرافية عالم متجدد
-    </button>
-  </section>
-
-</main>
-
-<footer>
-  <p>الأستاذ الدكتور فراس عبد الجبار عبد الله</p>
-  <p>جامعة ديالى - كلية التربية للعلوم الإنسانية - قسم الجغرافية</p>
-  <p>جميع الحقوق محفوظة © <span id="year"></span></p>
-</footer>
-
-<script>
-"use strict";
-
-const BLOG = "https://www.firasabdabduljabar.com";
-
-const postsEl = document.getElementById("posts");
-const noteEl = document.getElementById("feedNote");
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-const FALLBACK_IMAGE =
-  "https://placehold.co/600x400/eaf0f4/123c55?text=Geography";
-
-function cleanText(html = "") {
-  const doc = new DOMParser().parseFromString(html, "text/html");
-  return (doc.body.textContent || "").replace(/\s+/g, " ").trim();
-}
-
-function dateText(value) {
-  if (!value) return "";
-
-  const date = new Date(value);
-
-  if (isNaN(date.getTime())) return "";
-
-  return new Intl.DateTimeFormat("ar-IQ", {
-    year: "numeric",
-    month: "long",
-    day: "numeric"
-  }).format(date);
-}
-
-function getPostImage(entry) {
-
-  let image = entry.media$thumbnail?.url;
-
-  if (!image) {
-    const content =
-      entry.content?.$t || entry.summary?.$t || "";
-
-    const doc = new DOMParser().parseFromString(
-      content, "text/html"
-    );
-
-    image = doc.querySelector("img")?.getAttribute("src");
-  }
-
-  if (!image) return FALLBACK_IMAGE;
-
-  // تحسين حجم صورة Blogger عند توفر مسار الحجم
-  return image.replace(/\/s\d+(-c)?\//, "/w600-h400/");
-}
-
-function createPost(entry) {
-
-  const link =
-    entry.link?.find(item => item.rel === "alternate")?.href || BLOG;
-
-  const title = cleanText(
-    entry.title?.$t || "منشور جغرافي"
-  );
-
-  const date = dateText(entry.published?.$t);
-
-  const excerpt = cleanText(
-    entry.summary?.$t ||
-    entry.content?.$t || ""
-  ).slice(0, 160);
-
-  const article = document.createElement("article");
-  article.className = "post";
-
-  const image = document.createElement("img");
-  image.className = "post-image";
-  image.src = getPostImage(entry);
-  image.alt = title;
-  image.loading = "lazy";
-
-  image.onerror = () => {
-    image.onerror = null;
-    image.src = FALLBACK_IMAGE;
-  };
-
-  const content = document.createElement("div");
-  content.className = "post-content";
-
-  const time = document.createElement("time");
-  time.textContent = date;
-
-  const heading = document.createElement("h3");
-  heading.textContent = title;
-
-  const description = document.createElement("p");
-  description.className = "note";
-  description.textContent =
-    excerpt + (excerpt.length >= 160 ? "..." : "");
-
-  const anchor = document.createElement("a");
-  anchor.href = link;
-  anchor.target = "_blank";
-  anchor.rel = "noopener noreferrer";
-  anchor.textContent = "اقرأ المنشور ←";
-
-  content.append(time, heading, description, anchor);
-  article.append(image, content);
-
-  return article;
-}
-
-// جلب المنشورات باستخدام JSONP لتجنب مشكلة CORS
-function loadPosts() {
-
-  noteEl.textContent =
-    "جارٍ الاتصال بخلاصة المدونة...";
-
-  const callbackName =
-    "bloggerCallback_" + Date.now();
-
-  const script = document.createElement("script");
-
-  let finished = false;
-
-  const timeout = setTimeout(() => {
-    finish();
-    showError("انتهت مهلة الاتصال بخلاصة المدونة.");
-  }, 15000);
-
-  function finish() {
-    if (finished) return;
-
-    finished = true;
-    clearTimeout(timeout);
-    script.remove();
-
-    try {
-      delete window[callbackName];
-    } catch (e) {
-      window[callbackName] = undefined;
-    }
-  }
-
-  window[callbackName] = function(data) {
-
-    if (finished) return;
-
-    finish();
-
-    try {
-      const entries = data?.feed?.entry || [];
-
-      if (!entries.length) {
-        showError("لم يتم العثور على منشورات في الخلاصة.");
-        return;
-      }
-
-      const fragment = document.createDocumentFragment();
-
-      entries.forEach(entry => {
-        fragment.appendChild(createPost(entry));
-      });
-
-      postsEl.replaceChildren(fragment);
-
-      noteEl.textContent =
-        "تم تحميل " + entries.length +
-        " منشورات من مدونة الجغرافية عالم متجدد.";
-
-    } catch (error) {
-      console.error("Feed processing:", error);
-      showError("تعذر معالجة بيانات المنشورات.");
-    }
-  };
-
-  script.onerror = () => {
-    finish();
-    showError("تعذر الاتصال بخلاصة Blogger.");
-  };
-
-  const feedURL =
-    BLOG +
-    "/feeds/posts/default?alt=json-in-script" +
-    "&max-results=6" +
-    "&orderby=published" +
-    "&callback=" + encodeURIComponent(callbackName);
-
-  script.src = feedURL;
-
-  document.head.appendChild(script);
-}
-
-function showError(message) {
-
-  postsEl.replaceChildren();
-
-  const article = document.createElement("article");
-  article.className = "post";
-
-  const heading = document.createElement("h3");
-  heading.textContent = "المحتوى الأكاديمي";
-
-  const description = document.createElement("p");
-  description.className = "note";
-  description.textContent = message;
-
-  const anchor = document.createElement("a");
-  anchor.href = BLOG;
-  anchor.target = "_blank";
-  anchor.rel = "noopener noreferrer";
-  anchor.textContent = "زيارة الموقع ←";
-
-  article.append(heading, description, anchor);
-  postsEl.appendChild(article);
-
-  noteEl.textContent =
-    "يمكنك زيارة المدونة للاطلاع على أحدث المواد.";
-}
-
-// تشغيل تحميل المنشورات
-loadPosts();
-
-// تثبيت التطبيق PWA
-let deferredPrompt = null;
-
-const installBtn =
-  document.getElementById("installBtn");
-
-window.addEventListener("beforeinstallprompt", event => {
-  event.preventDefault();
-  deferredPrompt = event;
-  installBtn.hidden = false;
-});
-
-installBtn.addEventListener("click", async () => {
-
-  if (!deferredPrompt) return;
-
-  deferredPrompt.prompt();
-
-  await deferredPrompt.userChoice;
-
-  deferredPrompt = null;
-  installBtn.hidden = true;
-});
-
-// تسجيل Service Worker
-if ("serviceWorker" in navigator &&
-    location.protocol.startsWith("http")) {
-
-  window.addEventListener("load", () => {
-
-    navigator.serviceWorker
-      .register("./sw.js")
-      .catch(error => {
-        console.error("Service Worker:", error);
-      });
-
-  });
-}
-</script>
-
+  <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="الصفحة الرئيسية">
+      <span class="brandmark" aria-hidden="true">🌐</span>
+      <span class="brand-copy">
+        <strong>الجغرافية عالم متجدد</strong>
+        <small>الموسوعة الأكاديمية الجغرافية</small>
+      </span>
+    </a>
+
+    <form class="app-search" id="searchForm" role="search">
+      <label class="visually-hidden" for="siteSearch">ابحث في التطبيق</label>
+      <input id="siteSearch" name="q" type="search" placeholder="ابحث في البحوث والمقالات والمحاضرات..." autocomplete="off">
+      <button type="submit" aria-label="بحث">⌕</button>
+    </form>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <button class="install" id="installBtn" type="button" hidden>تثبيت التطبيق</button>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow">منصة المعرفة والبحث الجغرافي</p>
+        <h1 id="heroTitle">اكتشف العالم <em>بعين جغرافية</em></h1>
+        <p>بوابة أكاديمية تجمع البحوث والدراسات والمحاضرات والمصادر الجغرافية في تجربة رقمية واحدة.</p>
+        <a class="primary" href="#academicSections">استكشف الأبواب الأكاديمية <span aria-hidden="true">←</span></a>
+      </div>
+      <div class="hero-globe" aria-hidden="true">
+        <span class="globe-symbol">🌍</span>
+        <span class="orbit orbit-one"></span>
+        <span class="orbit orbit-two"></span>
+      </div>
+      <div class="hero-caption">الجغرافية عالم متجدد</div>
+    </section>
+
+    <section class="quick-stats" aria-label="تعريف بالمنصة">
+      <div><strong>منصة أكاديمية</strong><span>للمعرفة والبحث الجغرافي</span></div>
+      <div><strong>مصادر متنوعة</strong><span>بحوث ومحاضرات ومقالات</span></div>
+      <div><strong>تجربة تفاعلية</strong><span>للقراءة والاستكشاف</span></div>
+    </section>
+
+    <section class="section" id="academicSections" aria-labelledby="sectionsTitle">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">استكشف محتوى المنصة</p>
+          <h2 id="sectionsTitle">الأبواب الأكاديمية</h2>
+        </div>
+        <span class="section-mark" aria-hidden="true">✦</span>
+      </div>
+
+      <div class="quicklinks" id="sectionGrid">
+        <a class="section-card" href="#library" data-section="library">
+          <span class="section-icon" aria-hidden="true">📚</span>
+          <b>المكتبة الأكاديمية</b>
+          <small>البحوث والرسائل الجامعية</small>
+        </a>
+        <a class="section-card" href="#lectures" data-section="lectures">
+          <span class="section-icon" aria-hidden="true">🎓</span>
+          <b>المحاضرات الدراسية</b>
+          <small>مواد تعليمية للطلبة</small>
+        </a>
+        <a class="section-card" href="#political-geography" data-section="political-geography">
+          <span class="section-icon" aria-hidden="true">🌐</span>
+          <b>الجغرافية السياسية</b>
+          <small>دراسات وتحليلات سياسية</small>
+        </a>
+        <a class="section-card" href="#political-ecology" data-section="political-ecology">
+          <span class="section-icon" aria-hidden="true">🌱</span>
+          <b>الإيكولوجيا السياسية</b>
+          <small>البيئة والموارد والاستدامة</small>
+        </a>
+        <a class="section-card" href="#dictionary" data-section="dictionary">
+          <span class="section-icon" aria-hidden="true">📖</span>
+          <b>قاموس المصطلحات</b>
+          <small>مفاهيم ومصطلحات جغرافية</small>
+        </a>
+        <a class="section-card" href="#geographers" data-section="geographers">
+          <span class="section-icon" aria-hidden="true">👥</span>
+          <b>دليل الجغرافيين</b>
+          <small>شبكة الباحثين الجغرافيين</small>
+        </a>
+        <a class="section-card" href="#research-center" data-section="research-center">
+          <span class="section-icon" aria-hidden="true">🧭</span>
+          <b>مركز الباحث الجغرافي</b>
+          <small>أدوات ومصادر للباحثين</small>
+        </a>
+        <a class="section-card" href="#geo-quiz" data-section="geo-quiz">
+          <span class="section-icon" aria-hidden="true">📝</span>
+          <b>اختبر معلوماتك</b>
+          <small>اختبارات معرفية جغرافية</small>
+        </a>
+        <a class="section-card" href="#articles" data-section="articles">
+          <span class="section-icon" aria-hidden="true">📰</span>
+          <b>المقالات</b>
+          <small>موضوعات وقضايا جغرافية</small>
+        </a>
+        <a class="section-card" href="#book-reviews" data-section="book-reviews">
+          <span class="section-icon" aria-hidden="true">📘</span>
+          <b>مراجعة الكتب</b>
+          <small>قراءات وتقويمات علمية</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="feature-panel" aria-labelledby="featureTitle">
+      <div>
+        <p class="eyebrow">للباحثين وطلبة الدراسات العليا</p>
+        <h2 id="featureTitle">المعرفة الجغرافية في مكان واحد</h2>
+        <p>اكتشف أدوات البحث والمصادر الأكاديمية والمفاهيم الجغرافية، وتابع أحدث ما ينشر في المنصة.</p>
+      </div>
+      <a class="outline" href="#research-center">اكتشف مركز الباحث</a>
+      <span class="feature-art" aria-hidden="true">🧭</span>
+    </section>
+
+    <section class="section" id="latest" aria-labelledby="latestTitle">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">من المدونة الأكاديمية</p>
+          <h2 id="latestTitle">أحدث المنشورات</h2>
+        </div>
+        <a class="more-link" href="https://www.firasabdabduljabar.com/" target="_blank" rel="noopener">زيارة المدونة الأصلية ←</a>
+      </div>
+      <div class="posts" id="posts" aria-live="polite">
+        <p class="loading">جارٍ تحميل المنشورات الأكاديمية...</p>
+      </div>
+      <p class="note" id="feedNote">يتم الاتصال بمدونة الجغرافية عالم متجدد.</p>
+    </section>
+
+    <section class="quiz-panel" id="geo-quiz">
+      <span aria-hidden="true">🌍</span>
+      <div>
+        <h2>هل أنت مستعد لاختبار معرفتك الجغرافية؟</h2>
+        <p>اختبر معلوماتك وتعرّف إلى آفاق جديدة في علوم الجغرافية.</p>
+      </div>
+      <a href="#academicSections" data-section="geo-quiz">ابدأ الاستكشاف ←</a>
+    </section>
+  </main>
+
+  <footer>
+    <strong>الجغرافية عالم متجدد</strong>
+    <p>الأستاذ الدكتور فراس عبد الجبار عبد الله</p>
+    <p>جامعة ديالى – كلية التربية للعلوم الإنسانية – قسم الجغرافية</p>
+    <a href="https://www.firasabdabduljabar.com/" target="_blank" rel="noopener">المدونة الأصلية</a>
+    <small>© <span id="year"></span> جميع الحقوق محفوظة</small>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+    <a class="active" href="./"><span aria-hidden="true">⌂</span>الرئيسية</a>
+    <a href="#academicSections"><span aria-hidden="true">▦</span>الأبواب</a>
+    <a href="#latest"><span aria-hidden="true">▤</span>المنشورات</a>
+    <a href="#research-center"><span aria-hidden="true">🧭</span>الباحث</a>
+  </nav>
+
+  <script src="./app.js" defer></script>
 </body>
 </html>
